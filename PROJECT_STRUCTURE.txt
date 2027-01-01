@@ -1,0 +1,11 @@
+LabX_Python/
+  app.py
+  database.py
+  requirements.txt
+  README.md
+  .env.example
+  .gitignore
+  templates/
+  static/css/style.css
+  static/js/app.js
+  instance/  (SQLite database is created here on first run)
